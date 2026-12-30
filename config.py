@@ -1,0 +1,16 @@
+APP_TITLE = "AIUB GYM Management System"
+
+WINDOW_WIDTH = 1400
+WINDOW_HEIGHT = 850
+
+WINDOW_RESIZABLE = False
+
+PRIMARY_COLOR = "#0B4EA2"
+BACKGROUND_COLOR = "#F5F7FA"
+
+TITLE_FONT = ("Segoe UI", 24, "bold")
+NORMAL_FONT = ("Segoe UI", 11)
+
+LOGO_PATH = "assets/logo.png"
+
+VERSION = "Version 1.0"

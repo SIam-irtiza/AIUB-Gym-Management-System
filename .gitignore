@@ -1,0 +1,22 @@
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.matplotlib/
+.pytest_cache/
+# Private local records and exports
+data/
+*.csv
+*.pdf
+# Local environment configuration
+.env
+.env.*
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# Screenshots excluded from source repository
+Screenshot/
+screenshots/
